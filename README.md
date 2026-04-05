@@ -46,7 +46,7 @@ For a foreign dangerous substance to successfully cause harm, it must complete t
 1. **The ID Bypass:** It must perfectly mimic a host protein already listed in the **TBP (Titan Biological Protocol)**.
 2. **The TCG Grip Escape:** It must generate a kinetic force greater than $10^{15}$ natural affinity to break the TCG's lock.
 3. **Multi-Stage Quantum Tunneling:** It must "teleport" its entire molecular structure through the TCG/Cage barrier. 
-    * **Perfect Alignment:** It must tunnel not once, but through *every sequential layer* of the Titan barrier simultaneously.
+    * **Perfect Alignment:** It must tunnel not once, but through *every sequential layer* of the Titan barrier simultaneously maybe billions or trillions of times.
     * **Stochastic Jumble Resistance:** It must prevent its atoms from scrambling during the tunneling process. If even one atom shifts (the "Jumble"), the substance materializes as harmless biological scrap.
 4. **Residency Persistence:** It must maintain this "Perfect Tunneling" state for its entire residence time (t), which for prions is 10–40 years. 
 
