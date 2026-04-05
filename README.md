@@ -75,4 +75,4 @@ For substances that act more rapidly, the residence time is shorter.
 ## Acknowledgments
 This architecture is released freely to the world to ensure that no human ever dies from a pathogen or hazardous substance again. 
 
-> "The math is heavier than the universe; the body is safer than the mind." — Omar, Age 12
+> "The math is heavier than the universe; the body is safer than the mind." — Omar
